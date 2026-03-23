@@ -1,0 +1,45 @@
+.book-container{
+display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  width: 100%;             
+  justify-content: flex-start;
+}
+.book-card{
+   border-radius: 10px;
+  flex: 0 0 calc(33.33% - 20px);
+  box-shadow: 2px 2px 2px rgba(0,0,0,0.6);
+  padding: 20px;
+  box-sizing: border-box;
+}
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+li img{
+    height: 150px !important;
+    width: 100px;
+}
+.heart-btn {
+  margin-left: 5px;
+}
+.card-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+.cart-btn {
+  background-color: #ef5f37;
+  color: white;
+  border: none;
+  padding: 5px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.book-card :hover {
+  /* border: 2px solid #007bff; */
+  box-shadow: 0px 0px 15px rgba(243, 244, 246, 0.6); 
+  transform: scale(1.07);
+}
