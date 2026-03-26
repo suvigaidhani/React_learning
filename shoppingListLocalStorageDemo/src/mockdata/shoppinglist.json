@@ -1,0 +1,47 @@
+{
+  "shoppingList": [
+    {
+      "id": "1",
+      "name": "Milk",
+      "quantity": "2 liters",
+      "category": "Dairy",
+      "isPurchased": false
+    },
+    {
+      "id": "2",
+      "name": "Bread",
+      "quantity": "1 loaf",
+      "category": "Bakery",
+      "isPurchased": true
+    },
+    {
+      "id": "3",
+      "name": "Eggs",
+      "quantity": "12 pcs",
+      "category": "Poultry",
+      "isPurchased": true
+    },
+    {
+      "id": "4",
+      "name": "Apples",
+      "quantity": "1 kg",
+      "category": "Fruits",
+      "isPurchased": true
+    },
+    {
+      "id": "5",
+      "name": "Rice",
+      "quantity": "5 kg",
+      "category": "Groceries",
+      "isPurchased": true
+    },
+    {
+      "id": "6",
+      "name": "Cooking Oil",
+      "quantity": "1 liter",
+      "category": "Groceries",
+      "isPurchased": true
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
