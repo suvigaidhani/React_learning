@@ -1,0 +1,33 @@
+.container{
+    .container__logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #007bff;
+}
+    
+    &__nav {
+        background-color: #f1f6ed;
+        display: flex;
+        gap:20px;
+        justify-content: center;
+        align-items: center;  
+        padding: 10px;  
+        margin:10px; 
+       
+    a{
+        text-decoration: none;
+        color: inherit;   
+        font-weight: bold;
+    &.active{
+        color: #ff6f00;
+    }
+    }
+
+    }
+    
+
+    &__link{
+        color: #ee82c5;
+    }
+
+}

@@ -1,0 +1,29 @@
+.app {
+  position: relative;
+  min-height: 100vh;
+  display:flex;
+  flex-direction: column;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: url("/images/panchvati.jpg") center/cover no-repeat;
+
+    filter: blur(6px);
+    transform: scale(1.05);
+    z-index: -2;
+  }
+  &__Content{
+    flex: 1;
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    z-index: -1;
+  }
+}

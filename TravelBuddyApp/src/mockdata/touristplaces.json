@@ -1,0 +1,20 @@
+{
+ "touristPlaces" :
+ [   {
+        "id":1,
+        "name":"Panchvati",
+        "image":"/images/panchvati.jpg"
+    },
+    {
+        "id":2,
+        "name":"Sinhagad",
+        "image":"/images/sinhagad.jpg"
+    },
+    {
+        "id":3,
+        "name":"Golden Temple",
+        "image":"/images/goldenTemple.jpg"
+
+    }
+]
+}

@@ -1,0 +1,34 @@
+{
+   "restaurants": [{
+        "id":1,
+        "name":"ExpressInn",
+        "touristPlaceId":1,
+        "image":"./images/expressIn.jpeg",
+        "contact":9860345147,
+        "email":"restaurant@gmail.com",
+        "address":"Nashik- 422001"
+    },
+    {
+        "id":2,
+        "name":"Hayatt",
+        "touristPlaceId":2,
+        "image":"./images/hyatt.jpeg",
+        "contact":9860345147,
+        "email":"restaurant@gmail.com",
+        "address":"Pune -4113300"
+
+
+    },
+    {
+        "id":3,
+        "name":"Kaka-Da-Dhaba",
+        "touristPlaceId":3,
+        "image":"./images/dhaba.jpg",
+        "contact":9860345147,
+        "email":"restaurant@gmail.com",
+        "address":"Punjab -54132"
+
+
+
+    }]
+    }
